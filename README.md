@@ -1,6 +1,6 @@
 # 郑州轻工业大学 · 教学评教
 
-适配[郑州轻工业大学教务系统](https://jwgl.zzuli.edu.cn/)的个人开源浏览器扩展，支持 Chrome 和 Edge，使用 Manifest V3。
+一键评教脚本，适配[郑州轻工业大学教务系统](https://jwgl.zzuli.edu.cn/)，支持 Chrome 和 Edge。
 
 [下载安装包](https://github.com/yxaoi/zzuli-teaching-evaluation/releases/latest) · [使用说明](使用说明.md) · [MIT License](LICENSE)
 

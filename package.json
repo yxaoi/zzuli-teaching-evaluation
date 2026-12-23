@@ -2,7 +2,7 @@
   "name": "zzuli-teaching-evaluation",
   "version": "1.2.0",
   "private": true,
-  "description": "郑州轻工业大学教学评教浏览器扩展，支持 Chrome 和 Edge。",
+  "description": "一键评教脚本",
   "license": "MIT",
   "repository": {
     "type": "git",
