@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>郑州轻工业大学 教学评教</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M6 7.5h7a4 4 0 0 1 4 4V26a6 6 0 0 0-5-2.5H6V7.5Z"/><path d="M17 11.5a4 4 0 0 1 4-4h5V17"/><path class="mark-check" d="m21 22 3 3 5-6"/><path d="M9.5 12h3M9.5 16h3"/></svg>
+      </div>
+      <div><p class="school-name">郑州轻工业大学</p><h1>教学评教</h1></div>
+    </div>
+    <button id="refresh" class="icon-button" type="button" title="刷新状态" aria-label="刷新状态">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.2 7a7 7 0 0 1 11.7-1L20 9M4 15l2.1 3A7 7 0 0 0 17.8 17"/></svg>
+    </button>
+  </header>
+  <main>
+    <section id="status-card" class="status-card" data-tone="neutral" aria-label="评教进度" aria-live="polite">
+      <div class="status-heading">
+        <span class="section-label">评教进度</span>
+        <span class="status-badge"><span class="dot" aria-hidden="true"></span><span id="status-title">连接中</span></span>
+      </div>
+      <div class="progress-heading">
+        <div class="progress-number" id="course-count"><strong id="completed-count">0</strong><span class="slash">/</span><span id="total-count">0</span><span class="unit">门</span></div>
+        <span id="progress-percent">0%</span>
+      </div>
+      <progress id="progress" max="1" value="0" aria-label="已完成课程"></progress>
+      <div class="course-line"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.5h8.5A1.5 1.5 0 0 1 15 5v11.5H5A1.5 1.5 0 0 1 3.5 15V5A1.5 1.5 0 0 1 5 3.5ZM6.5 7H12M6.5 10H11M3.5 13.5H15"/></svg><span id="course-current">等待连接课程列表</span></div>
+      <p id="status-detail" hidden></p>
+    </section>
+    <div class="summary-grid" aria-label="填写规则">
+      <div class="summary-item"><span>评分</span><strong>8–10 <small>分</small></strong></div>
+      <div class="summary-item"><span>意见</span><strong>自动填写</strong></div>
+    </div>
+    <div class="setting-row">
+      <span>课程间隔</span>
+      <fieldset id="course-delay" class="segments">
+        <legend class="sr-only">课程间隔</legend>
+        <label><input type="radio" name="courseDelay" value="3000"><span>3 秒</span></label>
+        <label><input type="radio" name="courseDelay" value="5000" checked><span>5 秒</span></label>
+        <label><input type="radio" name="courseDelay" value="8000"><span>8 秒</span></label>
+      </fieldset>
+    </div>
+    <div class="actions">
+      <button id="start" class="primary" type="button" title="按序填写并提交" aria-label="开始评教并提交" disabled><span id="start-label">开始评教</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5"/></svg></button>
+      <button id="stop" class="stop-button" type="button" hidden><span>停止评教</span><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="6" width="8" height="8" rx="1"/></svg></button>
+      <button id="fill" class="secondary" type="button" title="填写当前评价，不提交" disabled>仅填写</button>
+    </div>
+    <details id="log-details">
+      <summary><span>运行记录</span><span id="log-count">0</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></summary>
+      <ol id="logs"></ol><p id="empty-log">暂无记录</p>
+    </details>
+  </main>
+  <script src="presentation.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

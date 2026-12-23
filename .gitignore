@@ -1,0 +1,13 @@
+/dist/
+/node_modules/
+/coverage/
+/验证记录.md
+/.codex/
+/.agents/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,21 @@
+{
+  "name": "zzuli-teaching-evaluation",
+  "version": "1.2.0",
+  "private": true,
+  "description": "郑州轻工业大学教学评教浏览器扩展，支持 Chrome 和 Edge。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yxaoi/zzuli-teaching-evaluation.git"
+  },
+  "homepage": "https://github.com/yxaoi/zzuli-teaching-evaluation#readme",
+  "bugs": { "url": "https://github.com/yxaoi/zzuli-teaching-evaluation/issues" },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node tools/check.js",
+    "icons": "node tools/make-icons.js",
+    "fixture": "node tools/serve-fixture.js",
+    "package": "pwsh -NoProfile -File tools/package.ps1"
+  },
+  "engines": { "node": ">=18" }
+}
